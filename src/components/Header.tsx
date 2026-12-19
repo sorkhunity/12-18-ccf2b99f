@@ -1,4 +1,3 @@
-import OrganizationServices from "./OrganizationServices";
 import React, { useState } from 'react';
 import { Sparkles, User, Shield, Menu, X, LogIn, ChevronDown, Layers, BookOpen, Crown, PhoneCall, HelpCircle } from 'lucide-react';
 
@@ -174,7 +173,6 @@ export const Header: React.FC<HeaderProps> = ({ currentRoute, navigate, user = {
           </div>
         </div>
       )}
-    <OrganizationServices business={"پلتفرم آموزش طراحی کاراکتر برای نوجوانان12تا18سال"} />
 </header>
   );
 };

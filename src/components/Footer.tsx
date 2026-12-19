@@ -1,3 +1,4 @@
+import OrganizationServices from "./OrganizationServices";
 import React from 'react';
 import { Sparkles, Heart, ShieldCheck, Mail, Phone, MapPin, ExternalLink } from 'lucide-react';
 
@@ -105,6 +106,9 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
           </div>
         </div>
       </div>
-    </footer>
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-3 px-4 pt-4">
+          <OrganizationServices business={"پلتفرم آموزش طراحی کاراکتر برای نوجوانان12تا18سال"} />
+        </div>
+      </footer>
   );
 };
