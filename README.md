@@ -1,2 +1,8 @@
-# 12-18-ccf2b99f
-پلتفرم آموزش طراحی کاراکتر برای نوجوانان12تا18سال — built with Sorkh.app
+# پلتفرم آموزش طراحی کاراکتر برای نوجوانان12تا18سال
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
