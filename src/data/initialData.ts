@@ -1,4 +1,4 @@
-import { StyleItem, CharacterItem } from '../types';
+import { StyleItem, CharacterItem, PlanItem } from '../types';
 
 export const INITIAL_STYLES: StyleItem[] = [
   {
@@ -98,10 +98,10 @@ export const INITIAL_PLANS: PlanItem[] = [
   {
     id: 'plan-free',
     name: 'پلن رایگان (Starter)',
-    price: 0,
-    currency: 'IRT',
-    interval: 'ماهانه',
-    description: 'مناسب برای شروع یادگیری و آشنایی با ساخت کاراکترهای هوش مصنوعی',
+    price: '0',
+    numericPrice: 0,
+    period: 'ماهانه',
+    isPopular: false,
     features: [
       '۵ تولید کاراکتر در ماه',
       'دسترسی به استایل‌های پایه',
@@ -112,10 +112,10 @@ export const INITIAL_PLANS: PlanItem[] = [
   {
     id: 'plan-pro',
     name: 'پلن نوجوان خلاق (Pro)',
-    price: 490000,
-    currency: 'IRT',
-    interval: 'ماهانه',
-    description: 'مخصوص نوجوانان علاقه‌مند به گیم، انیمیشن و استریمینگ حرفه‌ای',
+    price: '۴۹۰,۰۰۰',
+    numericPrice: 490000,
+    period: 'ماهانه',
+    isPopular: true,
     features: [
       'تولید نامحدود کاراکتر با هوش مصنوعی',
       'دسترسی کامل به تمام استایل‌های انیمه‌ای و گیمی',
@@ -126,10 +126,10 @@ export const INITIAL_PLANS: PlanItem[] = [
   {
     id: 'plan-business',
     name: 'پلن کسب‌وکار (Business)',
-    price: 1490000,
-    currency: 'IRT',
-    interval: 'ماهانه',
-    description: 'ویژه استارتاپ‌ها، طراحان و کسب‌وکارهای کوچک برای ماسکوت‌سازی و برندینگ',
+    price: '۱,۴۹۰,۰۰۰',
+    numericPrice: 1490000,
+    period: 'ماهانه',
+    isPopular: false,
     features: [
       'حق نشر تجاری کامل آثار و ماسکوت‌ها',
       'تولید ماسکوت‌های اختصاصی کسب‌وکار',
@@ -141,5 +141,4 @@ export const INITIAL_PLANS: PlanItem[] = [
 
 export const initialStyles = INITIAL_STYLES;
 export const initialCharacters = INITIAL_CHARACTERS;
-export const INITIAL_PLANS = INITIAL_PLANS;
 export const initialPlans = INITIAL_PLANS;
